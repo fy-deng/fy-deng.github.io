@@ -114,8 +114,7 @@ const items = buildTocTree(headings);
     };
   }
 
-  document.addEventListener("astro:page-load", initToc);
-  document.addEventListener("astro:before-swap", () => cleanup?.());
+  initToc();
 </script>
 
 <style is:global>

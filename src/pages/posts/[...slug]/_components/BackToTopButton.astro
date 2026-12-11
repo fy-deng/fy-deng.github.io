@@ -144,8 +144,7 @@ const items = withToc ? buildTocTree(headings) : [];
     };
   }
 
-  document.addEventListener("astro:page-load", initPostFab);
-  document.addEventListener("astro:before-swap", () => cleanup?.());
+  initPostFab();
 </script>
 
 <style is:global>
